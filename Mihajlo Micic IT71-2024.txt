@@ -1,0 +1,33 @@
+Šta se testira?
+Šta želimo da dokažemo testom?
+Koje vrednosti prosleđujemo formi da bismo to testirali?
+
+Test 1:
+1. Da li ima 20 izvodjaca kao sto pise.
+2. Ocekujemo da izadje 20 razlicitih izvodjaca.
+3. Prosledjujemo Last.Fm "sajta".
+
+Test 2:
+1. Prikaz fanova za odredjenog izvodjaca.
+2. Ocekujemo da ce izaci broj fanova.
+3. Klik na Last.Fm.
+
+Test 3:
+1. Uspesan pregled predstojeceg koncerta.
+2. Ocekujemo da ce izaci lokacija, dan, datum I vreme predstojeceg koncerta zajedno sa udaljenoscu od trenutne GPS lokacije korisnika.
+3. Klikom na MusicFone Reommender.
+
+Test 4:
+1. Dodavanje izvodjaca u listu Selected Artists.
+2. Ocekujemo dodavanje izabranog izovdjaca u listu Selected Artists.
+3. Klik na Add za Selected Artists.
+
+Test 5:
+1. Funkcionalnost brisanja iz liste Selected Artists.
+2. Ocekujemo uspesno brisanje izvodjaca sa liste Selected Artists.
+3. Klik na Remove.
+
+Test 6:
+1. Funkcionalnost brisanja svih izvodjaca iz liste Selected Artists.
+2. Ocekujemo uspesno brisanje svih izvodjaca iz liste Selected Artists.
+3. Klik na dugme Clear.
